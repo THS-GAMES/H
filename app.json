@@ -1,0 +1,16 @@
+{
+  "expo": {
+    "name": "HSF Creator AI",
+    "slug": "hsf-creator-ai",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "scheme": "hsfcreatorai",
+    "plugins": [
+      "expo-router"
+    ],
+    "android": {
+      "package": "com.hsfcreatorai.app"
+    }
+  }
+}
